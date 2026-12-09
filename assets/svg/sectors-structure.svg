@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" role="img" aria-label="原创信息图：六大赛道行业结构，需求、供给、壁垒与风险">
+  <rect width="1100" height="620" fill="#FFFDF8"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="48" y="48" font-size="24" font-weight="700" fill="#183D32">六大赛道行业结构图</text>
+    <text x="48" y="74" font-size="13" fill="#667068">按需求来源、供给形态、核心壁垒与主要风险拆解 · 研究框架</text>
+    <line x1="48" y1="92" x2="1052" y2="92" stroke="#DCD7C9"/>
+
+    <g transform="translate(48,118)">
+      <rect width="318" height="216" fill="#F6F2E9" stroke="#DCD7C9"/><rect width="318" height="40" fill="#183D32"/>
+      <text x="18" y="27" font-size="15" font-weight="700" fill="#FFFDF8">A 健康食品与营养食品</text>
+      <text x="18" y="70" font-size="13" fill="#202521">需求：健康管理与日常营养补充</text>
+      <text x="18" y="98" font-size="13" fill="#202521">供给：功能原料 + 配方 + 品牌教育</text>
+      <text x="18" y="126" font-size="13" fill="#202521">壁垒：证据、配方稳定、合规声称</text>
+      <text x="18" y="154" font-size="13" fill="#202521">风险：概念先行、功效边界模糊</text>
+      <text x="18" y="190" font-size="12" fill="#B89A61">创业切口：细分人群的日常化产品</text>
+    </g>
+    <g transform="translate(391,118)">
+      <rect width="318" height="216" fill="#F6F2E9" stroke="#DCD7C9"/><rect width="318" height="40" fill="#2C594A"/>
+      <text x="18" y="27" font-size="15" font-weight="700" fill="#FFFDF8">B 地方特色食品现代化</text>
+      <text x="18" y="70" font-size="13" fill="#202521">需求：地域文化、情感与尝鲜</text>
+      <text x="18" y="98" font-size="13" fill="#202521">供给：传统工艺 + 标准化生产</text>
+      <text x="18" y="126" font-size="13" fill="#202521">壁垒：风味还原、产地故事、渠道</text>
+      <text x="18" y="154" font-size="13" fill="#202521">风险：小众天花板、复制困难</text>
+      <text x="18" y="190" font-size="12" fill="#B89A61">创业切口：可常温运输的核心单品</text>
+    </g>
+    <g transform="translate(734,118)">
+      <rect width="318" height="216" fill="#F6F2E9" stroke="#DCD7C9"/><rect width="318" height="40" fill="#B89A61"/>
+      <text x="18" y="27" font-size="15" font-weight="700" fill="#183D32">C 冷冻食品与便捷食品</text>
+      <text x="18" y="70" font-size="13" fill="#202521">需求：省时、稳定、家庭备餐</text>
+      <text x="18" y="98" font-size="13" fill="#202521">供给：工厂预制 + 冷链履约</text>
+      <text x="18" y="126" font-size="13" fill="#202521">壁垒：冷链、产能利用、复购</text>
+      <text x="18" y="154" font-size="13" fill="#202521">风险：履约成本高、价格竞争</text>
+      <text x="18" y="190" font-size="12" fill="#B89A61">创业切口：场景明确的家庭餐食</text>
+    </g>
+    <g transform="translate(48,358)">
+      <rect width="318" height="216" fill="#F6F2E9" stroke="#DCD7C9"/><rect width="318" height="40" fill="#183D32"/>
+      <text x="18" y="27" font-size="15" font-weight="700" fill="#FFFDF8">D 调味品与复合调味料</text>
+      <text x="18" y="70" font-size="13" fill="#202521">需求：家庭烹饪与餐饮标准化</text>
+      <text x="18" y="98" font-size="13" fill="#202521">供给：配方、发酵/复配、渠道</text>
+      <text x="18" y="126" font-size="13" fill="#202521">壁垒：口味记忆、经销商网络</text>
+      <text x="18" y="154" font-size="13" fill="#202521">风险：同质化、渠道费用上升</text>
+      <text x="18" y="190" font-size="12" fill="#B89A61">创业切口：具体菜系的复合调味</text>
+    </g>
+    <g transform="translate(391,358)">
+      <rect width="318" height="216" fill="#F6F2E9" stroke="#DCD7C9"/><rect width="318" height="40" fill="#2C594A"/>
+      <text x="18" y="27" font-size="15" font-weight="700" fill="#FFFDF8">E 宠物食品</text>
+      <text x="18" y="70" font-size="13" fill="#202521">需求：宠物家庭化、精细化喂养</text>
+      <text x="18" y="98" font-size="13" fill="#202521">供给：宠物饲料生产与品牌</text>
+      <text x="18" y="126" font-size="13" fill="#202521">壁垒：配方验证、信任、复购</text>
+      <text x="18" y="154" font-size="13" fill="#202521">风险：适用法规体系与人类食品不同</text>
+      <text x="18" y="190" font-size="12" fill="#B89A61">创业切口：细分功能与年龄段</text>
+    </g>
+    <g transform="translate(734,358)">
+      <rect width="318" height="216" fill="#F6F2E9" stroke="#DCD7C9"/><rect width="318" height="40" fill="#B89A61"/>
+      <text x="18" y="27" font-size="15" font-weight="700" fill="#183D32">F 银发食品</text>
+      <text x="18" y="70" font-size="13" fill="#202521">需求：咀嚼、消化、营养密度</text>
+      <text x="18" y="98" font-size="13" fill="#202521">供给：质地改良 + 营养设计</text>
+      <text x="18" y="126" font-size="13" fill="#202521">壁垒：人群细分、渠道信任</text>
+      <text x="18" y="154" font-size="13" fill="#202521">风险：概念泛化、支付能力差异</text>
+      <text x="18" y="190" font-size="12" fill="#B89A61">创业切口：日常可长期食用的形态</text>
+    </g>
+  </g>
+</svg>

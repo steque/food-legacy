@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="原创信息图：中国食品产业链全景，上游农业原料、中游制造加工、下游渠道消费">
+  <rect width="1200" height="560" fill="#FFFDF8"/>
+  <text x="48" y="52" font-size="26" font-weight="700" fill="#183D32" font-family="PingFang SC, Microsoft YaHei, sans-serif">中国食品产业链全景</text>
+  <text x="48" y="78" font-size="13" fill="#667068" font-family="PingFang SC, Microsoft YaHei, sans-serif">从农田到餐桌：价值传递、风险传递与利润分布</text>
+  <line x1="48" y1="96" x2="1152" y2="96" stroke="#DCD7C9"/>
+
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="48" y="124" width="330" height="330" fill="#F6F2E9" stroke="#DCD7C9"/>
+    <rect x="48" y="124" width="330" height="46" fill="#183D32"/>
+    <text x="66" y="154" font-size="16" font-weight="700" fill="#FFFDF8">上游 · 农业与原料</text>
+    <g fill="#FFFDF8" stroke="#DCD7C9">
+      <rect x="66" y="188" width="294" height="52"/><rect x="66" y="250" width="294" height="52"/>
+      <rect x="66" y="312" width="294" height="52"/><rect x="66" y="374" width="294" height="52"/>
+    </g>
+    <g font-size="14" fill="#202521">
+      <text x="80" y="220">种植业 / 养殖业 / 水产</text>
+      <text x="80" y="282">种业、农资与耕地服务</text>
+      <text x="80" y="344">产地初加工与分选</text>
+      <text x="80" y="406">原料贸易与价格形成</text>
+    </g>
+    <g font-size="11" fill="#B89A61"><text x="80" y="238">规模分散 · 品质波动 · 季节性强</text><text x="80" y="300">成本敏感 · 政策影响大</text><text x="80" y="362">保鲜与标准化是关键</text><text x="80" y="424">采购半径决定成本</text></g>
+
+    <rect x="435" y="124" width="330" height="330" fill="#F6F2E9" stroke="#DCD7C9"/>
+    <rect x="435" y="124" width="330" height="46" fill="#2C594A"/>
+    <text x="453" y="154" font-size="16" font-weight="700" fill="#FFFDF8">中游 · 食品制造与加工</text>
+    <g fill="#FFFDF8" stroke="#DCD7C9">
+      <rect x="453" y="188" width="294" height="52"/><rect x="453" y="250" width="294" height="52"/>
+      <rect x="453" y="312" width="294" height="52"/><rect x="453" y="374" width="294" height="52"/>
+    </g>
+    <g font-size="14" fill="#202521">
+      <text x="467" y="220">产品定位与配方研发</text>
+      <text x="467" y="282">加工制造 / OEM / ODM</text>
+      <text x="467" y="344">包装、检测与保质期</text>
+      <text x="467" y="406">品牌、法规与质量控制</text>
+    </g>
+    <g font-size="11" fill="#B89A61"><text x="467" y="238">产品力是长期资产</text><text x="467" y="300">产能与柔性决定效率</text><text x="467" y="362">合规是不可省的门槛</text><text x="467" y="424">毛利来自结构与规模</text></g>
+
+    <rect x="822" y="124" width="330" height="330" fill="#F6F2E9" stroke="#DCD7C9"/>
+    <rect x="822" y="124" width="330" height="46" fill="#B89A61"/>
+    <text x="840" y="154" font-size="16" font-weight="700" fill="#183D32">下游 · 渠道与消费</text>
+    <g fill="#FFFDF8" stroke="#DCD7C9">
+      <rect x="840" y="188" width="294" height="52"/><rect x="840" y="250" width="294" height="52"/>
+      <rect x="840" y="312" width="294" height="52"/><rect x="840" y="374" width="294" height="52"/>
+    </g>
+    <g font-size="14" fill="#202521">
+      <text x="854" y="220">商超、便利与社区零售</text>
+      <text x="854" y="282">电商、内容电商与私域</text>
+      <text x="854" y="344">餐饮供应链与企业团购</text>
+      <text x="854" y="406">家庭消费与复购形成</text>
+    </g>
+    <g font-size="11" fill="#B89A61"><text x="854" y="238">终端陈列与周转</text><text x="854" y="300">流量成本持续变化</text><text x="854" y="362">订单稳定但账期长</text><text x="854" y="424">真实需求来自复购</text></g>
+
+    <g stroke="#B89A61" stroke-width="2" fill="none">
+      <path d="M382 288 H430 M425 280 L433 288 L425 296"/>
+      <path d="M769 288 H817 M812 280 L820 288 L812 296"/>
+    </g>
+
+    <rect x="48" y="482" width="1104" height="56" fill="#F0EADB" stroke="#DCD7C9"/>
+    <text x="66" y="505" font-size="13" font-weight="700" fill="#183D32">横向支撑体系</text>
+    <text x="66" y="526" font-size="12" fill="#5A645D">法规与标准 · 冷链与仓储 · 检测认证 · 金融与资本 · 数字化与数据 · 产业集群与人才</text>
+  </g>
+</svg>

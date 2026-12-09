@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="原创图表：企业生命周期与不同阶段的组织重点">
+  <rect width="1200" height="360" fill="#FFFDF8"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="48" y="46" font-size="23" font-weight="700" fill="#183D32">企业生命周期与组织重点</text>
+    <text x="48" y="72" font-size="13" fill="#667068">组织能力应当领先于业务规模，而不是滞后于危机</text>
+    <line x1="48" y1="96" x2="1152" y2="96" stroke="#DCD7C9"/>
+    <path d="M70 300 C230 290 330 250 470 190 C610 130 760 112 1130 120" fill="none" stroke="#183D32" stroke-width="3"/>
+    <path d="M70 300 C230 290 330 250 470 190 C610 130 760 112 1130 120 L1130 320 L70 320Z" fill="#F6F2E9" opacity=".7"/>
+    <g stroke="#B89A61" stroke-width="1.4" stroke-dasharray="4 4">
+      <path d="M250 280 V320 M470 190 V320 M700 128 V320 M950 116 V320"/>
+    </g>
+    <g font-size="13" font-weight="700" fill="#183D32">
+      <text x="76" y="312">初创期</text><text x="276" y="312">成长期</text><text x="500" y="312">规范期</text>
+      <text x="730" y="312">成熟期</text><text x="980" y="312">传承/转型期</text>
+    </g>
+    <g fill="#FFFDF8" stroke="#DCD7C9">
+      <rect x="70" y="180" width="176" height="72"/><rect x="276" y="130" width="176" height="72"/>
+      <rect x="482" y="92" width="176" height="72"/><rect x="712" y="70" width="176" height="72"/>
+      <rect x="948" y="70" width="204" height="72"/>
+    </g>
+    <g font-size="12" fill="#202521">
+      <text x="84" y="206">创始人驱动</text><text x="84" y="228">单品验证 · 现金流</text>
+      <text x="290" y="156">团队补位</text><text x="290" y="178">SOP 与质量控制</text>
+      <text x="496" y="118">制度化管理</text><text x="496" y="140">财务、授权与审计</text>
+      <text x="726" y="96">专业化经营</text><text x="726" y="118">职业经理人与预算</text>
+      <text x="962" y="96">所有权/经营权分离</text><text x="962" y="118">接班人、治理与文化</text>
+    </g>
+  </g>
+</svg>

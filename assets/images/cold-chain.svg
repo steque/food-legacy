@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="原创插画：冷链物流，仓储、冷藏车与温控">
+  <rect width="800" height="400" fill="#F6F2E9"/>
+  <rect x="0" y="0" width="800" height="8" fill="#183D32"/>
+  <rect x="48" y="56" width="704" height="252" fill="#FFFDF8" stroke="#DCD7C9"/>
+  <g stroke="#183D32" stroke-width="2" fill="none">
+    <rect x="76" y="88" width="196" height="176"/>
+    <path d="M76 140 h196 M76 196 h196 M76 252 h196 M174 88 v176"/>
+    <rect x="316" y="160" width="240" height="104"/>
+    <path d="M556 184 h64 v80 h-64 M620 208 h40 l36 34 v22 h-76"/>
+    <circle cx="368" cy="272" r="20"/><circle cx="506" cy="272" r="20"/>
+    <path d="M360 160 v-22 h52 v22"/>
+  </g>
+  <g fill="#E4D4B4">
+    <rect x="88" y="100" width="70" height="30"/><rect x="186" y="100" width="70" height="30"/>
+    <rect x="88" y="156" width="70" height="30"/><rect x="186" y="156" width="70" height="30"/>
+    <rect x="88" y="212" width="70" height="30"/><rect x="186" y="212" width="70" height="30"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="84" y="288" font-size="12" fill="#667068">冷库：分区、批次、先进先出</text>
+    <text x="316" y="146" font-size="12" fill="#183D32" font-weight="700">冷藏运输 · 全程温控记录</text>
+    <text x="76" y="344" font-size="12" fill="#667068">控制点：预冷 · 装载 · 干线温控 · 末端交接 · 断链预警 · 到货温度验收</text>
+  </g>
+  <path d="M284 176 h22 M300 170 l8 6 -8 6" stroke="#B89A61" stroke-width="2" fill="none"/>
+  <text x="660" y="345" font-size="10" fill="#B89A61" font-family="PingFang SC, Microsoft YaHei, sans-serif">原创矢量插画</text>
+</svg>

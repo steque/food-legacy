@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-label="原创路线图：家族企业代际传承的长期路径">
+  <rect width="1200" height="390" fill="#FFFDF8"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="48" y="46" font-size="23" font-weight="700" fill="#183D32">家族企业代际传承路线图</text>
+    <text x="48" y="72" font-size="13" fill="#667068">传承不是一次交接仪式，而是持续多年的治理工程</text>
+    <line x1="48" y1="96" x2="1152" y2="96" stroke="#DCD7C9"/>
+    <g fill="#FFFDF8" stroke="#DCD7C9">
+      <rect x="48" y="126" width="210" height="108"/><rect x="280" y="126" width="210" height="108"/>
+      <rect x="512" y="126" width="210" height="108"/><rect x="744" y="126" width="210" height="108"/>
+      <rect x="976" y="126" width="176" height="108"/>
+    </g>
+    <g font-size="13" font-weight="700" fill="#183D32">
+      <text x="64" y="154">01 战略与盘点</text><text x="296" y="154">02 治理设计</text>
+      <text x="528" y="154">03 接班人培养</text><text x="760" y="154">04 经营权过渡</text>
+      <text x="992" y="154">05 长期迭代</text>
+    </g>
+    <g font-size="11" fill="#667068">
+      <text x="64" y="180">资产、债务、知识产权清单</text><text x="296" y="180">股权架构与股东协议</text>
+      <text x="528" y="180">轮岗、考核、外部历练</text><text x="760" y="180">授权边界与经理人制度</text>
+      <text x="992" y="180">家族会议与定期复核</text>
+      <text x="64" y="205">家族成员意愿访谈</text><text x="296" y="205">家族宪章与议事规则</text>
+      <text x="528" y="205">导师制与决策训练</text><text x="760" y="205">利润分配与风险隔离</text>
+      <text x="992" y="205">争议解决与文化传承</text>
+      <text x="64" y="227">输出：传承地图</text><text x="296" y="227">输出：治理文件</text>
+      <text x="528" y="227">输出：接班计划</text><text x="760" y="227">输出：授权手册</text>
+      <text x="992" y="227">输出：年度复核</text>
+    </g>
+    <g stroke="#B89A61" stroke-width="2" fill="none">
+      <path d="M262 180 H274 M268 174 L276 180 L268 186"/>
+      <path d="M494 180 H506 M500 174 L508 180 L500 186"/>
+      <path d="M726 180 H738 M732 174 L740 180 L732 186"/>
+      <path d="M958 180 H970 M964 174 L972 180 L964 186"/>
+    </g>
+    <rect x="48" y="272" width="1104" height="78" fill="#183D32"/>
+    <text x="66" y="300" font-size="13" font-weight="700" fill="#FFFDF8">三条不可混淆的线</text>
+    <text x="66" y="324" font-size="12" fill="#E4D4B4">所有权（股权与分配） · 经营权（岗位与授权） · 家族关系（沟通与规则）——三者应分别设计、书面记录。</text>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="原创路线图：品牌从定位到品牌资产的五个阶段">
+  <rect width="1200" height="360" fill="#FFFDF8"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="48" y="46" font-size="23" font-weight="700" fill="#183D32">品牌成长路线图</text>
+    <text x="48" y="72" font-size="13" fill="#667068">品牌资产是可累积的长期资产，不应只等于一次视觉设计</text>
+    <path d="M70 268 C250 240 420 244 580 204 C760 158 940 150 1130 112" fill="none" stroke="#B89A61" stroke-width="3"/>
+    <g fill="#183D32">
+      <circle cx="120" cy="258" r="8"/><circle cx="352" cy="232" r="8"/><circle cx="584" cy="202" r="8"/>
+      <circle cx="816" cy="160" r="8"/><circle cx="1064" cy="120" r="8"/>
+    </g>
+    <g fill="#FFFDF8" stroke="#DCD7C9">
+      <rect x="48" y="282" width="180" height="56"/><rect x="272" y="252" width="180" height="56"/>
+      <rect x="496" y="220" width="180" height="56"/><rect x="720" y="180" width="180" height="56"/>
+      <rect x="968" y="138" width="184" height="56"/>
+    </g>
+    <g font-size="13" font-weight="700" fill="#183D32">
+      <text x="62" y="304">01 定位与命名</text><text x="286" y="274">02 商标与包装</text>
+      <text x="510" y="242">03 故事与视觉</text><text x="734" y="202">04 渠道与口碑</text>
+      <text x="982" y="160">05 品牌资产</text>
+    </g>
+    <g font-size="11" fill="#667068">
+      <text x="62" y="324">人群与差异化</text><text x="286" y="294">检索、注册、包材合规</text>
+      <text x="510" y="262">可复述的品牌叙事</text><text x="734" y="222">复购、评价、内容沉淀</text>
+      <text x="982" y="180">商标、配方、文化与信任</text>
+    </g>
+    <g font-size="11" fill="#B89A61">
+      <text x="48" y="126">长期主义：一致性 &gt; 一次性爆点</text>
+      <text x="48" y="150">每一次包装、客服与售后都在为品牌资产加分或减分。</text>
+    </g>
+  </g>
+</svg>

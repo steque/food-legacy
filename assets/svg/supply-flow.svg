@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="原创流程图：食品供应链从产地到消费者的环节及控制点">
+  <rect width="1200" height="360" fill="#FFFDF8"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="48" y="46" font-size="23" font-weight="700" fill="#183D32">食品供应链流程与控制点</text>
+    <text x="48" y="72" font-size="13" fill="#667068">常温与冷链的差异，决定了成本结构、损耗率与市场半径</text>
+    <line x1="48" y1="96" x2="1152" y2="96" stroke="#DCD7C9"/>
+    <g fill="#FFFDF8" stroke="#DCD7C9">
+      <rect x="48" y="128" width="164" height="96"/><rect x="240" y="128" width="164" height="96"/>
+      <rect x="432" y="128" width="164" height="96"/><rect x="624" y="128" width="164" height="96"/>
+      <rect x="816" y="128" width="164" height="96"/><rect x="1008" y="128" width="144" height="96"/>
+    </g>
+    <g font-size="13" font-weight="700" fill="#183D32">
+      <text x="62" y="156">产地与采购</text><text x="254" y="156">供应商管理</text>
+      <text x="446" y="156">入库与仓储</text><text x="638" y="156">加工与包装</text>
+      <text x="830" y="156">干线 / 冷链</text><text x="1022" y="156">终端交付</text>
+    </g>
+    <g font-size="11" fill="#667068">
+      <text x="62" y="181">产地资源与季节</text><text x="254" y="181">资质、价格、账期</text>
+      <text x="446" y="181">批次、先进先出</text><text x="638" y="181">排产、损耗、留样</text>
+      <text x="830" y="181">温控、时效、承运</text><text x="1022" y="181">验收、退货、周转</text>
+      <text x="62" y="207">控制：农残与规格</text><text x="254" y="207">控制：准入与绩效</text>
+      <text x="446" y="207">控制：温湿度与虫害</text><text x="638" y="207">控制：工艺与清洁</text>
+      <text x="830" y="207">控制：断链与异常</text><text x="1022" y="207">控制：签收与反馈</text>
+    </g>
+    <g stroke="#B89A61" stroke-width="2" fill="none">
+      <path d="M216 176 H234 M228 170 L236 176 L228 182"/>
+      <path d="M408 176 H426 M420 170 L428 176 L420 182"/>
+      <path d="M600 176 H618 M612 170 L620 176 L612 182"/>
+      <path d="M792 176 H810 M804 170 L812 176 L804 182"/>
+      <path d="M984 176 H1002 M996 170 L1004 176 L996 182"/>
+    </g>
+    <rect x="48" y="260" width="1104" height="62" fill="#F0EADB" stroke="#DCD7C9"/>
+    <text x="66" y="285" font-size="13" font-weight="700" fill="#183D32">核心指标</text>
+    <text x="66" y="308" font-size="12" fill="#5A645D">采购单价 · 到货合格率 · 库存周转天数 · 损耗率 · 冷链断链次数 · 订单满足率 · 单位物流成本</text>
+  </g>
+</svg>

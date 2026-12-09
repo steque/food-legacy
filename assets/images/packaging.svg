@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="原创插画：食品包装与零售陈列，包装结构与标签信息">
+  <rect width="800" height="440" fill="#F6F2E9"/>
+  <rect x="0" y="0" width="800" height="8" fill="#183D32"/>
+  <rect x="48" y="48" width="704" height="310" fill="#FFFDF8" stroke="#DCD7C9"/>
+  <g stroke="#183D32" stroke-width="2" fill="none">
+    <rect x="96" y="102" width="150" height="210"/>
+    <path d="M96 142 h150 M96 286 h150"/>
+    <rect x="290" y="130" width="160" height="182"/>
+    <path d="M290 168 h160 M290 278 h160"/>
+    <rect x="500" y="90" width="190" height="222"/>
+    <path d="M500 132 h190 M500 274 h190"/>
+    <path d="M48 344 h704"/>
+  </g>
+  <g fill="#E4D4B4">
+    <rect x="116" y="158" width="110" height="10"/><rect x="116" y="180" width="76" height="8"/>
+    <rect x="310" y="184" width="120" height="10"/><rect x="310" y="206" width="88" height="8"/>
+    <rect x="520" y="148" width="150" height="12"/><rect x="520" y="174" width="100" height="9"/>
+  </g>
+  <g fill="#2C594A">
+    <circle cx="171" cy="244" r="24"/><circle cx="370" cy="244" r="22"/><circle cx="595" cy="230" r="28"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="96" y="92" font-size="13" fill="#183D32" font-weight="700">包装结构</text>
+    <text x="290" y="120" font-size="13" fill="#183D32" font-weight="700">标签信息</text>
+    <text x="500" y="80" font-size="13" fill="#183D32" font-weight="700">货架呈现</text>
+    <text x="96" y="384" font-size="12" fill="#667068">包材适配产线 · 标签合规 · 运输保护 · 开箱体验 · 货架识别度</text>
+  </g>
+  <text x="660" y="422" font-size="10" fill="#B89A61" font-family="PingFang SC, Microsoft YaHei, sans-serif">原创矢量插画</text>
+</svg>

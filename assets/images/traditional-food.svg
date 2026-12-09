@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="原创插画：传统食品制作，案板、蒸笼与手艺人">
+  <rect width="800" height="440" fill="#F6F2E9"/>
+  <rect x="0" y="0" width="800" height="8" fill="#183D32"/>
+  <rect x="48" y="48" width="704" height="310" fill="#FFFDF8" stroke="#DCD7C9"/>
+  <g stroke="#183D32" stroke-width="2" fill="none">
+    <rect x="90" y="270" width="290" height="18"/>
+    <path d="M110 288 v70 M360 288 v70"/>
+    <ellipse cx="540" cy="232" rx="112" ry="26"/>
+    <path d="M428 232 v44 M652 232 v44 M452 276 v36 M628 276 v36"/>
+    <ellipse cx="540" cy="276" rx="88" ry="20"/>
+    <path d="M198 216 c0-34 24-58 56-58 s56 24 56 58"/>
+    <rect x="222" y="216" width="64" height="54"/>
+  </g>
+  <g fill="#B89A61">
+    <circle cx="254" cy="182" r="30"/>
+    <path d="M214 270 c4-22 18-34 40-34 s36 12 40 34Z"/>
+  </g>
+  <g fill="#E4D4B4">
+    <circle cx="160" cy="262" r="10"/><circle cx="190" cy="258" r="8"/><circle cx="312" cy="260" r="9"/>
+    <rect x="482" y="220" width="30" height="14" rx="7"/><rect x="548" y="216" width="32" height="16" rx="8"/>
+  </g>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="90" y="92" font-size="16" font-weight="700" fill="#183D32">地方风味的现代化命题</text>
+    <text x="90" y="120" font-size="13" fill="#667068">保留风味记忆，同时建立可复制的工艺与质量标准</text>
+    <text x="90" y="392" font-size="12" fill="#667068">传统工艺 · 配方记录 · 标准化转化 · 产地故事 · 常温化与包装适配</text>
+  </g>
+  <text x="650" y="420" font-size="10" fill="#B89A61" font-family="PingFang SC, Microsoft YaHei, sans-serif">原创矢量插画</text>
+</svg>

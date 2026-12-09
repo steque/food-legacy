@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="原创示意图：食品创业单品财务模型，从成本到现金流">
+  <rect width="1200" height="420" fill="#FFFDF8"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="48" y="46" font-size="23" font-weight="700" fill="#183D32">单品财务模型示意</text>
+    <text x="48" y="72" font-size="13" fill="#667068">售价减去变动成本得到贡献毛利；贡献毛利覆盖固定成本后才产生经营利润</text>
+    <line x1="48" y1="96" x2="1152" y2="96" stroke="#DCD7C9"/>
+
+    <rect x="48" y="126" width="1104" height="58" fill="#F6F2E9" stroke="#DCD7C9"/>
+    <text x="66" y="162" font-size="14" font-weight="700" fill="#183D32">售价（含税/不含税须统一口径）</text>
+    <rect x="48" y="184" width="760" height="58" fill="#B89A61"/>
+    <text x="66" y="220" font-size="14" font-weight="700" fill="#183D32">变动成本：原料 + 包材 + 加工 + 物流 + 损耗 + 渠道扣点</text>
+    <rect x="808" y="184" width="344" height="58" fill="#2C594A"/>
+    <text x="826" y="220" font-size="14" font-weight="700" fill="#FFFDF8">贡献毛利</text>
+    <rect x="808" y="242" width="240" height="58" fill="#183D32"/>
+    <text x="826" y="278" font-size="13" fill="#FFFDF8">固定成本</text>
+    <rect x="1048" y="242" width="104" height="58" fill="#E4D4B4"/>
+    <text x="1060" y="278" font-size="13" fill="#183D32">利润</text>
+
+    <g font-size="12" fill="#667068">
+      <text x="48" y="330">盈亏平衡销量 = 月固定成本 ÷ 单件贡献毛利</text>
+      <text x="48" y="356">现金流关注点：库存资金占用、应收账款账期、促销前置投入、返货与损耗</text>
+      <text x="48" y="382">压力测试：售价下降 10% / 销量下降 20% / 原料上涨 15% 时是否仍能覆盖固定成本</text>
+    </g>
+    <g stroke="#B89A61" stroke-width="1.5" fill="none">
+      <path d="M388 84 V116 M380 108 L388 116 L396 108"/>
+    </g>
+  </g>
+</svg>

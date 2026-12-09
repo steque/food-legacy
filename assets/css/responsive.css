@@ -1,0 +1,97 @@
+/* FoodLegacy 响应式适配：1440 / 1024 / 768 / 390 / 375 / 320 */
+
+@media (max-width: 1180px) {
+  .main-nav { gap: 16px; }
+  .main-nav a { font-size: 13px; }
+  .feature-split { gap: 36px; }
+  .page-grid { gap: 36px; grid-template-columns: 190px minmax(0, 1fr); }
+}
+
+@media (max-width: 1024px) {
+  .wrap, .wrap-narrow { width: min(calc(100% - 40px), var(--wrap)); }
+  .main-nav { display: none; }
+  .menu-btn { display: inline-flex; }
+  .header-inner { min-height: 66px; }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+  .kpi:nth-child(2) { border-right: 0; }
+  .kpi:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .link-list { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 30px; }
+  .section { padding: 72px 0; }
+  .hero-inner { padding: 100px 0 88px; }
+}
+
+@media (max-width: 768px) {
+  .wrap, .wrap-narrow { width: calc(100% - 32px); }
+  body { font-size: 15px; }
+  .section { padding: 58px 0; }
+  .section-head { display: block; margin-bottom: 28px; }
+  .section-head p { margin-top: 12px; }
+  .grid-2, .grid-3, .grid-4, .feature-split, .tool-layout { grid-template-columns: 1fr; }
+  .feature-split figure { order: -1; }
+  .hero-inner { padding: 78px 0 70px; }
+  .hero .subtitle { font-size: 17px; }
+  .hero-meta { gap: 14px; }
+  .hero-meta span { padding-left: 10px; }
+  .page-hero { padding: 54px 0 46px; }
+  .page-hero::after { width: 300px; height: 300px; right: -150px; top: -140px; }
+  .page-grid { display: block; }
+  .toc { position: static; border-left: 0; border-bottom: 1px solid var(--line); padding: 0 0 12px; margin-bottom: 28px; }
+  .toc a { display: inline-block; margin-right: 14px; font-size: 12px; }
+  .article h2 { margin-top: 42px; }
+  .card { padding: 22px; }
+  .sector-card { padding: 20px; }
+  .steps .step { grid-template-columns: 58px 1fr; gap: 10px; }
+  .step::before { font-size: 19px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .table-scroll { margin: 0 -2px; }
+  .tool-card.wide { grid-column: auto; }
+}
+
+@media (max-width: 480px) {
+  .wrap, .wrap-narrow { width: calc(100% - 28px); }
+  h1 { font-size: 32px; }
+  h2 { font-size: 25px; }
+  .brand-en { font-size: 15px; }
+  .brand-cn { font-size: 9px; }
+  .brand-mark { width: 29px; height: 29px; }
+  .nav-tools { gap: 6px; }
+  .icon-btn { width: 34px; height: 34px; }
+  .mobile-panel nav { grid-template-columns: 1fr 1fr; gap: 0 12px; padding: 8px 18px 20px; }
+  .mobile-panel a { font-size: 13px; }
+  .hero-inner { padding: 64px 0 58px; }
+  .hero .subtitle { font-size: 16px; }
+  .btn-row { gap: 10px; }
+  .btn { padding: 11px 18px; font-size: 13px; width: 100%; }
+  .btn-row .btn { width: 100%; }
+  .kpi { padding: 20px 12px 20px 0; }
+  .kpi-num { font-size: 27px; }
+  .kpi-label { font-size: 12px; }
+  .grid-4 { grid-template-columns: 1fr; }
+  .grid-3 { grid-template-columns: 1fr; }
+  .link-list { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 26px; }
+  .footer-bottom { flex-direction: column; gap: 8px; }
+  .field { grid-template-columns: 1fr 100px; gap: 8px; }
+  .field label { font-size: 13px; }
+  .result-main strong { font-size: 27px; }
+  .tool-card { padding: 20px 16px; }
+  .figure { padding: 8px; }
+  .steps .step { grid-template-columns: 46px 1fr; gap: 8px; }
+  .page-nav { flex-direction: column; }
+  .search-overlay { padding: 6vh 14px; }
+  .search-dialog { padding: 18px; }
+  .back-top { right: 12px; bottom: 12px; }
+}
+
+@media (max-width: 360px) {
+  .wrap, .wrap-narrow { width: calc(100% - 22px); }
+  .brand-cn { display: none; }
+  .mobile-panel nav { grid-template-columns: 1fr; }
+  .kpi-grid { grid-template-columns: 1fr; }
+  .kpi { border-right: 0 !important; border-bottom: 1px solid var(--line) !important; padding: 16px 0; }
+  .kpi:last-child { border-bottom: 0 !important; }
+  .field { grid-template-columns: 1fr 86px; }
+  .section-head { gap: 10px; }
+}
